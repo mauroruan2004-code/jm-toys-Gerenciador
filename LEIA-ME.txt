@@ -1,0 +1,2 @@
+JM TOYS V11 — interface operacional
+Publique os seis arquivos (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, offline.html) na raiz do repositório após backup. Não é necessário SQL. Atualize todos os dispositivos online antes de usar offline. Rascunho local separado da fila offline; não entra no backup até finalizar a visita. Recolha rápida preserva os relógios e registra premiações estimadas, sem conferência física.
